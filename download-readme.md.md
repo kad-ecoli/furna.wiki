@@ -30,7 +30,16 @@ All DNAs that interact with RNAs
 All proteins that interact with RNAs
 
 ## [ligand.tsv.gz](https://zhanggroup.org/furna/data/ligand.tsv.gz) ##
-All small molecule ligands (regular ligands and metal ions) that interact with RNAs
+All small molecules (regular ligands and metal ions) that interact with at least one RNA in FURNA
+1. 3-letter Chemical Component Dictionary (CCD) ID used by the PDB database to uniquely identify a small molecule
+2. Chemical formula of the small molecule
+3. International Chemical Identifier (InChI)
+4. InChIKey (hashed InChI)
+5. Semicolon separated list of SMILES string
+6. Name of the small molecule
+7. ChEMBL ID
+8. DrugBank ID
+9. ZINC ID
 
 ## [attract_fimo.tsv.gz](https://zhanggroup.org/furna/data/attract_fimo.tsv.gz) ##
 Match to ATtRACT motifs for protein binding
@@ -43,7 +52,7 @@ Match to ATtRACT motifs for protein binding
 7. ATtRACT motif ID.
 8. Gene name of the RNA-binding protein for the motif.
 9. Gene ID of the RNA-binding protein for the motif.
-10. Semi-colon separated list of PubMed ID for the citation of the motif. "PubMed ID is not available" if no citation is found.
+10. Semicolon separated list of PubMed ID for the citation of the motif. "PubMed ID is not available" if no citation is found.
 
 
 ## [parent.tsv.gz](https://zhanggroup.org/furna/data/parent.tsv.gz) ##
