@@ -7,7 +7,7 @@ All RNA entries in the FURNA database with the following columns:
 3. Length (number of nucleotides with experimentally determined coordinates)
 4. Resolution ("NA" for NMR structures without resolution)
 5. Comma-separated list of Rfam familues
-6. RNAcentral entry
+6. RNAcentral ID
 7. Comma-separated list of PubMed ID
 8. EC number
 9. Comma-separated list of GO terms (Molecular Function), excluding parent terms
@@ -22,12 +22,31 @@ All RNA entries in the FURNA database with the following columns:
 
 ## [interaction.tsv.gz](https://zhanggroup.org/furna/data/interaction.tsv.gz) ##
 All ligand-RNA interactions
+1. 4-letter PDB ID
+2. Chain ID (author assigned)
 
 ## [dna.tsv.gz](https://zhanggroup.org/furna/data/dna.tsv.gz) ##
 All DNAs that interact with RNAs
+1. 4-letter PDB ID
+2. Chain ID (author assigned)
+3. Length (number of nucleotides with experimentally determined coordinates)
+4. NCBI Taxonomy ID
+5. Sequence for amino acid residues with experimentally determined coordinates
+6. Name of the PDB chain
 
 ## [protein.tsv.gz](https://zhanggroup.org/furna/data/protein.tsv.gz) ##
-All proteins that interact with RNAs
+All proteins that interact with at least one RNA
+1. 4-letter PDB ID
+2. Chain ID (author assigned)
+3. Length (number of amino acid residues with experimentally determined coordinates)
+4. UniProt accession ID
+5. EC number
+6. Comma-separated list of GO terms (Molecular Function), excluding parent terms
+7. Comma-separated list of GO terms (Biological Process), excluding parent terms
+8. Comma-separated list of GO terms (Cellular Component), excluding parent terms
+9. NCBI Taxonomy ID
+10. Sequence for amino acid residues with experimentally determined coordinates
+11. Name of the PDB chain
 
 ## [ligand.tsv.gz](https://zhanggroup.org/furna/data/ligand.tsv.gz) ##
 All small molecules (regular ligands and metal ions) that interact with at least one RNA in FURNA
