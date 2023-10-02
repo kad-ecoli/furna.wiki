@@ -1,6 +1,6 @@
 # Documentation for all tab-separated tables available for download #
 
-### rna.tsv.gz ###
+## [rna.tsv.gz](https://zhanggroup.org/furna/data/rna.tsv.gz) ##
 All RNA entries in the FURNA database with the following columns:
 1. 4-letter PDB ID
 2. Chain ID (author assigned)
@@ -19,3 +19,6 @@ All RNA entries in the FURNA database with the following columns:
 15. Dot-bracket format secondary structure assigned by DSSR
 16. Title of the full PDB structure
 17. Name of the PDB chain
+
+## [interaction.tsv.gz](https://zhanggroup.org/furna/data/interaction.tsv.gz) ##
+All ligand-RNA interactions
