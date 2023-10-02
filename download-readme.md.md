@@ -43,7 +43,7 @@ Match to ATtRACT motifs for protein binding
 7. ATtRACT motif ID.
 8. Gene name of the RNA-binding protein for the motif.
 9. Gene ID of the RNA-binding protein for the motif.
-10. PubMed ID for the citation of the motif.
+10. Semi-colon separated list of PubMed ID for the citation of the motif. "PubMed ID is not available" if no citation is found.
 
 
 ## [parent.tsv.gz](https://zhanggroup.org/furna/data/parent.tsv.gz) ##
