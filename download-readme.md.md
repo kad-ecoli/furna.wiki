@@ -3,7 +3,7 @@
 ## [rna.tsv.gz](https://zhanggroup.org/furna/data/rna.tsv.gz) ##
 All RNA entries in the FURNA database with the following columns:
 1. 4-letter PDB ID
-2. Chain ID (author assigned)
+2. Chain ID (author assigned) in the asymmetric unit
 3. Length (number of nucleotides with experimentally determined coordinates)
 4. Resolution ("NA" for NMR structures without resolution)
 5. Comma-separated list of Rfam familues
@@ -23,12 +23,21 @@ All RNA entries in the FURNA database with the following columns:
 ## [interaction.tsv.gz](https://zhanggroup.org/furna/data/interaction.tsv.gz) ##
 All ligand-RNA interactions
 1. 4-letter PDB ID
-2. Chain ID (author assigned)
+2. Chain ID (author assigned) of the "receptor" RNA in the asymmetric unit
+3. Biological assembly (i.e., biounit) for which the ligand-RNA interaction is identified
+4. Ligand ID. For small molecules, the ligand ID is the 3-letter Chemical Component Dictionary (CCD) ID used by the PDB database. For macromolecules, the  ligand ID is one of "protein", "dna", or "rna".
+5. Chain ID of the ligand in the biological assembly.
+6. Ligand index. For macromolecules, this value is always 0. For small molecules, this values is 1 or greater. For example, the 5-th MG in the biological assembly that interact with the given "receptor" RNA chain will have a ligand index of 5.
+7. The original residue numbers for nucleotides on the "receptor" RNA that interact with the ligand.
+8. The residue numbers for nucleotides on the "receptor" RNA that interact with the ligand, renumbered such that the first nucleotide in the "receptor" RNA starts from 1.
+9. The residue sequence number of the macromolecular ligand. If the ligand consist of multiple residues, the first and last residue is separated by a "~".
+10. The amino acid/nucleotide sequence of the ligand. Empty for small molecule ligands.
+
 
 ## [dna.tsv.gz](https://zhanggroup.org/furna/data/dna.tsv.gz) ##
 All DNAs that interact with RNAs
 1. 4-letter PDB ID
-2. Chain ID (author assigned)
+2. Chain ID (author assigned) in the asymmetric unit
 3. Length (number of nucleotides with experimentally determined coordinates)
 4. NCBI Taxonomy ID
 5. Sequence for amino acid residues with experimentally determined coordinates
@@ -37,7 +46,7 @@ All DNAs that interact with RNAs
 ## [protein.tsv.gz](https://zhanggroup.org/furna/data/protein.tsv.gz) ##
 All proteins that interact with at least one RNA
 1. 4-letter PDB ID
-2. Chain ID (author assigned)
+2. Chain ID (author assigned) in the asymmetric unit
 3. Length (number of amino acid residues with experimentally determined coordinates)
 4. UniProt accession ID
 5. EC number
@@ -63,7 +72,7 @@ All small molecules (regular ligands and metal ions) that interact with at least
 ## [attract_fimo.tsv.gz](https://zhanggroup.org/furna/data/attract_fimo.tsv.gz) ##
 Match to ATtRACT motifs for protein binding
 1. 4-letter PDB ID
-2. Chain ID (author assigned)
+2. Chain ID (author assigned) in the asymmetric unit
 3. First nucleotide for the matched motif. The nucleotide number is the position in the sequence for nucleotides with experimentally determined coordinates. This may be different from the residue sequence number in the mmCIF or PDB file.
 4. Last nucleotide for the matched motif.
 5. q-value of the sequence-motif match
@@ -77,7 +86,7 @@ Match to ATtRACT motifs for protein binding
 ## [parent.tsv.gz](https://zhanggroup.org/furna/data/parent.tsv.gz) ##
 Full GO terms for each RNA, including the parent terms
 1. 4-letter PDB ID
-2. Chain ID (author assigned)
+2. Chain ID (author assigned) in the asymmetric unit
 3. Comma-separated list of GO terms (Molecular Function), including parent terms
 4. Comma-separated list of GO terms (Biological Process), including parent terms
 5. Comma-separated list of GO terms (Cellular Component), including parent terms
