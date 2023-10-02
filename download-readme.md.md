@@ -35,7 +35,7 @@ All ligand-RNA interactions
 
 
 ## [dna.tsv.gz](https://zhanggroup.org/furna/data/dna.tsv.gz) ##
-All DNAs that interact with RNAs
+All DNAs that interact with at least one RNA
 1. 4-letter PDB ID
 2. Chain ID (author assigned) in the asymmetric unit
 3. Length (number of nucleotides with experimentally determined coordinates)
