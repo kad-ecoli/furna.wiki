@@ -34,6 +34,17 @@ All small molecule ligands (regular ligands and metal ions) that interact with R
 
 ## [attract_fimo.tsv.gz](https://zhanggroup.org/furna/data/attract_fimo.tsv.gz) ##
 Match to ATtRACT motifs for protein binding
+1. 4-letter PDB ID
+2. Chain ID (author assigned)
+3. First nucleotide for the matched motif. The nucleotide number is the position in the sequence for nucleotides with experimentally determined coordinates. This may be different from the residue sequence number in the mmCIF or PDB file.
+4. Last nucleotide for the matched motif.
+5. q-value of the sequence-motif match
+6. The local region of the nucleotide sequence that matches the motif. Nucleotide U is converted to T.
+7. ATtRACT motif ID.
+8. Gene name of the RNA-binding protein for the motif.
+9. Gene ID of the RNA-binding protein for the motif.
+10. PubMed ID for the citation of the motif.
+
 
 ## [parent.tsv.gz](https://zhanggroup.org/furna/data/parent.tsv.gz) ##
 Full GO terms for each RNA, including the parent terms
